@@ -1,3 +1,3 @@
-import bot.db_client
+from bot.infrastructure.storage_sqlite import StorageSqlite
 
-bot.db_client.recreate_database()
+StorageSqlite().recreate_database()
